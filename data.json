@@ -1,5 +1,5 @@
 {
- "updated": "19 Dec 2026, 05:36 PM",
+ "updated": "19 Dec 2026, 05:50 PM",
  "rows": [
   {
    "name": "AD VIDEO",
@@ -158,7 +158,7 @@
   {
    "name": "AD VIDEO",
    "approved": "2026-12-18",
-   "status": "Not live",
+   "status": "Live",
    "creator": "Amydus",
    "drive": "https://drive.google.com/file/d/1shBQ1BbbbmsURE4FUItywVaX16pNxuXy/view?usp=drive_link",
    "lp": "",
@@ -169,13 +169,24 @@
   {
    "name": "AD VIDEO",
    "approved": "2026-12-18",
-   "status": "Not live",
+   "status": "Live",
    "creator": "Amydus",
    "drive": "https://drive.google.com/file/d/1DxboVw0RZEqO04HGuwAPvTd18K4HJT87/view?usp=drive_link",
    "lp": "",
    "notes": "",
    "video": true,
    "img": "snaps/a8a2dc5f0891238e802f4dbdbd7fe577.jpg"
+  },
+  {
+   "name": "AD CARAOUSEL",
+   "approved": "2026-12-19",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/drive/folders/1VXJHv8wWPYJDRxvJiS_vLrNMdrGkZIti?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": false,
+   "img": "snaps/0cc1eef081ae846f43471223b2c9484a.jpg"
   }
  ]
 }
