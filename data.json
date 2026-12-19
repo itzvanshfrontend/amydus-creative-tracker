@@ -1,178 +1,181 @@
-[
- {
-  "name": "AD VIDEO",
-  "approved": "2026-12-07",
-  "status": "Live",
-  "creator": "Amydus",
-  "drive": "https://drive.google.com/file/d/1vcMts3nqHFH098B1sovqIWzHTNMQr1M3/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap01.jpg"
- },
- {
-  "name": "AD VIDEO",
-  "approved": "2026-12-10",
-  "status": "Live",
-  "creator": "Amydus",
-  "drive": "https://drive.google.com/file/d/1W0GcC_yd7IViViFHF6xaSlxutu5Eju9K/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap02.jpg"
- },
- {
-  "name": "AD VIDEO",
-  "approved": "2026-12-10",
-  "status": "Live",
-  "creator": "Amydus",
-  "drive": "https://drive.google.com/file/d/1I9QW6R07eoklBRZTvUtiANKxZpnOzSl6/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap03.jpg"
- },
- {
-  "name": "AD VIDEO",
-  "approved": "2026-12-11",
-  "status": "Live",
-  "creator": "Amydus",
-  "drive": "https://drive.google.com/file/d/1wXyovPYinnK6ivCcqboj3goNpsqf0IWL/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap04.jpg"
- },
- {
-  "name": "AD VIDEO",
-  "approved": "2026-12-11",
-  "status": "Live",
-  "creator": "Amydus",
-  "drive": "https://drive.google.com/file/d/15vSf5BAF-ZHyQAUdAxWCDAOmsukuRhRB/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap05.jpg"
- },
- {
-  "name": "AD CREATIVE",
-  "approved": "2026-12-12",
-  "status": "Live",
-  "creator": "Curious Apes",
-  "drive": "https://drive.google.com/file/d/1CdI0ScqZnK-7hd3YrgPOFtjXCgi__0uK/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": false,
-  "img": "snaps/snap06.jpg"
- },
- {
-  "name": "AD CREATIVE",
-  "approved": "2026-12-12",
-  "status": "Live",
-  "creator": "Curious Apes",
-  "drive": "https://drive.google.com/file/d/1OgxEE8LB9BZao5HJkp-o04Avk1oabeN0/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": false,
-  "img": "snaps/snap07.jpg"
- },
- {
-  "name": "AD VIDEO",
-  "approved": "2026-12-15",
-  "status": "Live",
-  "creator": "Amydus",
-  "drive": "https://drive.google.com/file/d/1HYj0IrY-n-h33DmNVHZzDiYUijlb28rO/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap08.jpg"
- },
- {
-  "name": "AD VIDEO",
-  "approved": "2026-12-15",
-  "status": "Live",
-  "creator": "Amydus",
-  "drive": "https://drive.google.com/file/d/1bb1AokvsmBMGT9_mzq8wZNrStXG8YcVE/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap09.jpg"
- },
- {
-  "name": "AD VIDEO",
-  "approved": "2026-12-16",
-  "status": "Live",
-  "creator": "Amydus",
-  "drive": "https://drive.google.com/file/d/1VpBqiT5msptmH2hSqJUtONPSTjb9i0Lt/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap10.jpg"
- },
- {
-  "name": "AD CARAOUSEL",
-  "approved": "2026-12-19",
-  "status": "Live",
-  "creator": "Amydus",
-  "drive": "https://drive.google.com/drive/folders/1ECeI8m5Nnpqj_BiUEvbfwOfahZuOq3Gu?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": false,
-  "img": "snaps/snap11.jpg"
- },
- {
-  "name": "AD VIDEO",
-  "approved": "2026-12-16",
-  "status": "Live",
-  "creator": "Amydus",
-  "drive": "https://drive.google.com/file/d/1vwEZUIU_u77gcmcHcNaB3LQatss14gPF/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap12.jpg"
- },
- {
-  "name": "AD VIDEO",
-  "approved": "2026-12-17",
-  "status": "Live",
-  "creator": "Amydus",
-  "drive": "https://drive.google.com/file/d/1zIa7OrFc-qelGxROVUcD_kyzzkw7lxJX/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap13.jpg"
- },
- {
-  "name": "AD VIDEO",
-  "approved": "2026-12-19",
-  "status": "Live",
-  "creator": "Amydus",
-  "drive": "https://drive.google.com/file/d/10eeBuq3ThNI1tB4xfitgNrzflj42j29Y/view?usp=drive_link",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap14.jpg"
- },
- {
-  "name": "",
-  "approved": "2026-12-19",
-  "status": "Not live",
-  "creator": "Amydus",
-  "drive": "",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap15.jpg"
- },
- {
-  "name": "Video",
-  "approved": "2026-12-16",
-  "status": "Live",
-  "creator": "Curious Apes",
-  "drive": "",
-  "lp": "",
-  "notes": "",
-  "video": true,
-  "img": "snaps/snap12.jpg"
- }
-]
+{
+ "updated": "19 Dec 2026, 04:51 PM",
+ "rows": [
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-07",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/file/d/1vcMts3nqHFH098B1sovqIWzHTNMQr1M3/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/db8a4a42f48da4999cdda8e6a5086c5b.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-10",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/file/d/1W0GcC_yd7IViViFHF6xaSlxutu5Eju9K/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/e0dbe9d09077c7d641a302398f7daec4.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-10",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/file/d/1I9QW6R07eoklBRZTvUtiANKxZpnOzSl6/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/f9aab30cf6b21add5eef8d1b7f566697.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-11",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/file/d/1wXyovPYinnK6ivCcqboj3goNpsqf0IWL/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/08ae7360edc3e667e170fcdc356ae13b.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-11",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/file/d/15vSf5BAF-ZHyQAUdAxWCDAOmsukuRhRB/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/2c9c1d3d7d03fc97181319bed17e9b63.jpg"
+  },
+  {
+   "name": "AD CREATIVE",
+   "approved": "2026-12-12",
+   "status": "Live",
+   "creator": "Curious Apes",
+   "drive": "https://drive.google.com/file/d/1CdI0ScqZnK-7hd3YrgPOFtjXCgi__0uK/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": false,
+   "img": "snaps/f8eb4f727148d42d1a59eb837402b087.jpg"
+  },
+  {
+   "name": "AD CREATIVE",
+   "approved": "2026-12-12",
+   "status": "Live",
+   "creator": "Curious Apes",
+   "drive": "https://drive.google.com/file/d/1OgxEE8LB9BZao5HJkp-o04Avk1oabeN0/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": false,
+   "img": "snaps/0c87a95e16f021cadde506580ec2b950.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-15",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/file/d/1HYj0IrY-n-h33DmNVHZzDiYUijlb28rO/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/81ad2617a1e11c59dfb676a80bbb7a4a.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-15",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/file/d/1bb1AokvsmBMGT9_mzq8wZNrStXG8YcVE/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/abb0bfde391d5192176825062d6640e8.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-16",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/file/d/1VpBqiT5msptmH2hSqJUtONPSTjb9i0Lt/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/e78cc6e2e99fa4f4d794591d3c8f1177.jpg"
+  },
+  {
+   "name": "AD CARAOUSEL",
+   "approved": "2026-12-19",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/drive/folders/1ECeI8m5Nnpqj_BiUEvbfwOfahZuOq3Gu?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": false,
+   "img": "snaps/42b914ca720be7d470a831e29d40618a.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-16",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/file/d/1vwEZUIU_u77gcmcHcNaB3LQatss14gPF/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/9c9a0a0bc7f44e33a1de58ff3bbf1f24.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-17",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/file/d/1zIa7OrFc-qelGxROVUcD_kyzzkw7lxJX/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/30cfd77fe435137652bbfa9f465c642f.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-19",
+   "status": "Live",
+   "creator": "Amydus",
+   "drive": "https://drive.google.com/file/d/10eeBuq3ThNI1tB4xfitgNrzflj42j29Y/view?usp=drive_link",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/1a7dac911e5a3a9e603ad5555cf9f132.jpg"
+  },
+  {
+   "name": "",
+   "approved": "2026-12-19",
+   "status": "Not live",
+   "creator": "Amydus",
+   "drive": "",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/c0a1d01e97d9c0c311cdfdf83c71e540.jpg"
+  },
+  {
+   "name": "Video",
+   "approved": "2026-12-16",
+   "status": "Live",
+   "creator": "Curious Apes",
+   "drive": "",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/fa01a637763ce842757d08457252ff63.jpg"
+  }
+ ]
+}
