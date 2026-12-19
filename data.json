@@ -1,5 +1,5 @@
 {
- "updated": "19 Dec 2026, 04:51 PM",
+ "updated": "19 Dec 2026, 05:20 PM",
  "rows": [
   {
    "name": "AD VIDEO",
@@ -156,7 +156,7 @@
    "img": "snaps/1a7dac911e5a3a9e603ad5555cf9f132.jpg"
   },
   {
-   "name": "",
+   "name": "AD VIDEO",
    "approved": "2026-12-19",
    "status": "Not live",
    "creator": "Amydus",
@@ -167,15 +167,15 @@
    "img": "snaps/c0a1d01e97d9c0c311cdfdf83c71e540.jpg"
   },
   {
-   "name": "Video",
-   "approved": "2026-12-16",
-   "status": "Live",
-   "creator": "Curious Apes",
+   "name": "",
+   "approved": "2026-12-19",
+   "status": "Not live",
+   "creator": "Amydus",
    "drive": "",
    "lp": "",
    "notes": "",
-   "video": true,
-   "img": "snaps/fa01a637763ce842757d08457252ff63.jpg"
+   "video": false,
+   "img": ""
   }
  ]
 }
