@@ -1,5 +1,5 @@
 {
- "updated": "22 Dec 2026, 02:50 PM",
+ "updated": "22 Dec 2026, 03:05 PM",
  "rows": [
   {
    "name": "AD VIDEO",
@@ -194,10 +194,10 @@
    "status": "Not live",
    "creator": "Amydus",
    "drive": "",
-   "lp": "",
+   "lp": "https://www.amydus.com/products/plus-size-indigo-blue-denim-cotton-a-line-dress",
    "notes": "",
-   "video": false,
-   "img": ""
+   "video": true,
+   "img": "snaps/93d34bab7f4bc1f527c23e41d24969fe.jpg"
   },
   {
    "name": "AD VIDEO",
@@ -205,10 +205,10 @@
    "status": "Not live",
    "creator": "Amydus",
    "drive": "",
-   "lp": "",
+   "lp": "https://www.amydus.com/products/white-tummy-shaper-bell-bottom",
    "notes": "",
-   "video": false,
-   "img": ""
+   "video": true,
+   "img": "snaps/bb15fdf9dcd9014a9350f7358e7c0f20.jpg"
   },
   {
    "name": "AD VIDEO",
@@ -216,10 +216,10 @@
    "status": "Not live",
    "creator": "Amydus",
    "drive": "",
-   "lp": "",
+   "lp": "https://www.amydus.com/products/plus-size-blue-stripe-printed-top?_pos=19&_sid=bf6405090&_ss=r",
    "notes": "",
-   "video": false,
-   "img": ""
+   "video": true,
+   "img": "snaps/f863a003c418118c1c9c1af71effb4d8.jpg"
   },
   {
    "name": "AD VIDEO",
@@ -227,10 +227,32 @@
    "status": "Not live",
    "creator": "Amydus",
    "drive": "",
-   "lp": "",
+   "lp": "https://www.amydus.com/products/plus-size-black-border-snugweave%E2%84%A2-kurta",
    "notes": "",
-   "video": false,
-   "img": ""
+   "video": true,
+   "img": "snaps/de38c7748df2cca23512a54601644bbe.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-22",
+   "status": "Not live",
+   "creator": "Amydus",
+   "drive": "",
+   "lp": "https://www.amydus.com/products/plus-size-striped-printed-straight-georgette-kurta",
+   "notes": "",
+   "video": true,
+   "img": "snaps/65a9ed05c7355c791717c48d9d09968f.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-22",
+   "status": "Not live",
+   "creator": "Amydus",
+   "drive": "",
+   "lp": "https://www.amydus.com/products/plus-size-animal-print-snugweave-winter-kurta-coord-set?_pos=3&_sid=1c1d7fb8e&_ss=r",
+   "notes": "",
+   "video": true,
+   "img": "snaps/98bfce5f45476e77e211fa10a07d9c99.jpg"
   }
  ]
 }
