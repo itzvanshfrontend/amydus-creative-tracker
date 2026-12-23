@@ -1,5 +1,5 @@
 {
- "updated": "22 Dec 2026, 06:51 PM",
+ "updated": "23 Dec 2026, 02:50 PM",
  "rows": [
   {
    "name": "AD VIDEO",
@@ -253,6 +253,17 @@
    "notes": "",
    "video": true,
    "img": "snaps/98bfce5f45476e77e211fa10a07d9c99.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-23",
+   "status": "Not live",
+   "creator": "Amydus",
+   "drive": "",
+   "lp": "https://www.amydus.com/products/plus-size-multicolor-print-top",
+   "notes": "",
+   "video": true,
+   "img": "snaps/d91f1b6300d5748cc8f8a00721f50b5f.jpg"
   }
  ]
 }
