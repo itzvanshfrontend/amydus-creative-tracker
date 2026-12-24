@@ -1,5 +1,5 @@
 {
- "updated": "24 Dec 2026, 11:35 AM",
+ "updated": "24 Dec 2026, 12:50 PM",
  "rows": [
   {
    "name": "AD VIDEO",
@@ -271,7 +271,7 @@
    "status": "Not live",
    "creator": "Amydus",
    "drive": "",
-   "lp": "",
+   "lp": "https://ambraee.com/products/urban-desert-co-ord-set-copy-1?variant=53328454222118",
    "notes": "",
    "video": true,
    "img": "snaps/9a1acfb05a0d8d7e9055a5806286638a.jpg"
@@ -282,10 +282,10 @@
    "status": "Not live",
    "creator": "Amydus",
    "drive": "",
-   "lp": "",
+   "lp": "https://www.amydus.com/products/crease-seam-black-tummy-tucker-pants",
    "notes": "",
-   "video": false,
-   "img": ""
+   "video": true,
+   "img": "snaps/a1b2828dc29f9c3cf715489680ba345e.jpg"
   }
  ]
 }
