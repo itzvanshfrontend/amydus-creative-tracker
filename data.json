@@ -1,5 +1,5 @@
 {
- "updated": "25 Dec 2026, 11:06 AM",
+ "updated": "26 Dec 2026, 12:51 PM",
  "rows": [
   {
    "name": "AD VIDEO",
@@ -266,7 +266,7 @@
    "img": "snaps/d91f1b6300d5748cc8f8a00721f50b5f.jpg"
   },
   {
-   "name": "",
+   "name": "AD VIDEO",
    "approved": "2026-12-24",
    "status": "Not live",
    "creator": "Amydus",
@@ -277,7 +277,7 @@
    "img": "snaps/9a1acfb05a0d8d7e9055a5806286638a.jpg"
   },
   {
-   "name": "",
+   "name": "AD VIDEO",
    "approved": "2026-12-24",
    "status": "Not live",
    "creator": "Amydus",
@@ -286,6 +286,39 @@
    "notes": "",
    "video": true,
    "img": "snaps/a1b2828dc29f9c3cf715489680ba345e.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-26",
+   "status": "Not live",
+   "creator": "Amydus",
+   "drive": "",
+   "lp": "https://www.amydus.com/products/plus-size-black-white-monochromatic-a-line-dress",
+   "notes": "",
+   "video": true,
+   "img": "snaps/68660a76a52a48de9cfe46723f17ec0d.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-26",
+   "status": "Not live",
+   "creator": "Amydus",
+   "drive": "",
+   "lp": "https://www.amydus.com/products/plus-size-black-white-monochromatic-a-line-dress",
+   "notes": "",
+   "video": true,
+   "img": "snaps/5eacc272d9c60bad33ed88749605e413.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-26",
+   "status": "Not live",
+   "creator": "Amydus",
+   "drive": "",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/ab0324cf74b10208c1552e195110b7fa.jpg"
   }
  ]
 }
