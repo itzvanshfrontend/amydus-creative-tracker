@@ -1,5 +1,5 @@
 {
- "updated": "26 Dec 2026, 12:51 PM",
+ "updated": "26 Dec 2026, 01:07 PM",
  "rows": [
   {
    "name": "AD VIDEO",
@@ -319,6 +319,17 @@
    "notes": "",
    "video": true,
    "img": "snaps/ab0324cf74b10208c1552e195110b7fa.jpg"
+  },
+  {
+   "name": "AD VIDEO",
+   "approved": "2026-12-26",
+   "status": "Not live",
+   "creator": "Amydus",
+   "drive": "",
+   "lp": "",
+   "notes": "",
+   "video": true,
+   "img": "snaps/d94230f9c6aa6f54ac0ed3a3ee6be34d.jpg"
   }
  ]
 }
